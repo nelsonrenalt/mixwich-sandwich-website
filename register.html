@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIxWich - Register</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- connect ke file css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- navigation bar -->
+    <div class="navbar">
+        
+        <!-- logo -->
+        <a href="/index.html" class="logo">
+            MIxWich
+        </a>
+
+        <!-- menu untuk navigasi -->
+        <div class="menu" id="menu">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="register.html" class="active">Register</a>
+            <a href="events.html">Events</a>
+            <a href="location.html">Location</a>
+        </div>
+
+    </div>
+
+    <!-- container di tengah halaman -->
+    <div class="registration_box">
+
+        <!-- form registrasi -->
+        <form id="form">
+
+            <!-- judul -->
+            <h1>Registration Form</h1>
+            
+            <label for="name">Name <span class="required">*</span> </label>
+            <!-- tempat input nama, no hp, email, password -->
+            <input type="text" id="name" placeholder="Input yout name (e.g. Nelson)">
+            <!-- untuk error message -->
+            <span id="namaError" class="errorMessage"></span>
+            
+            <label for="phone">Phone Number <span class="required">*</span> </label>
+            <input type="text" id="phone" placeholder="Input your phone number (e.g. 08xxxxxxxxxx)">
+            <!-- untuk error message -->
+            <span id="phoneError" class="errorMessage"></span>
+
+            <label for="email">Email Address <span class="required">*</span> </label>
+            <input type="text" id="email" placeholder="Input you email (e.g. xxxxx@email.com)">
+            <!-- untuk error message -->
+            <span id="emailError" class="errorMessage"></span>
+
+            <label for="password">Password <span class="required">*</span> </label>
+            <input type="password" id="password" placeholder="Input your password">
+            <!-- untuk error message -->
+            <span id="passwordError" class="errorMessage"></span>
+
+            <label for="product">Favourite Product <span class="required">*</span> </label>
+            <!-- opsi dropdown -->
+            <select id="product">
+                <option selected disabled>Select Your Favourite Sandwich</option>
+                <option>Smoked Beef Melt Sandwich</option>
+                <option>Hot Smoked Beef Melt Sandwich</option>
+                <option>Chicken Teriyaki Sandwich</option>
+                <option>Tuna Crunch Sandwich</option>
+                <option>Egg Sandwich</option>
+                <option>Cheese Lava Sandwich</option>
+                <option>Fruit Sandwich</option>
+                <option>Banh Mi</option>
+                <option>Katsu Sando</option>
+            </select>
+
+            <label for="address">Complete Address <span class="required">*</span> </label>
+            <!-- textbox buat alamat -->
+            <textarea id="address" placeholder="Input your detailed address"></textarea>
+            <span id="addressError" class="errorMessage"></span>
+            
+            <!-- checkbox term -->
+            <div class="check" id="termBox">
+                <input type="checkbox" id="agree">
+                <label>I agree with terms <span class="required">*</span> </label>
+            </div>
+
+            <!-- checkbox notif email -->
+            <div class="check">
+                <input type="checkbox">
+                <label>I want to receive email notifications</label>
+            </div>
+
+            <!-- tombol register -->
+            <button type="submit" class="tombol2">
+                Register
+            </button>
+
+        </form>
+
+    </div>
+    
+    <!-- footer website -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>MIxWich</h2>
+                <p>
+                    Freshly made sandwiches with premium ingredients
+                    and unique flavors for everyone.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+                <h3>Navigation</h3>
+
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="register.html">Register</a>
+                <a href="events.html">Events</a>
+                <a href="location.html">Location</a>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="footer-copy">
+            © 2026 MIxWich. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- connect ke file js -->
+    <script src="/script.js"></script>
+
+</body>
+</html>
